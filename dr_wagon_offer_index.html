@@ -105,15 +105,55 @@
     const ITEMS = [
       {
         id: 'offer-1',         // unique id (used for force testing)
-        weight: 85,            // relative weight (85 = 85% chance if total is 100)
+        weight: 20,            // relative weight (85 = 85% chance if total is 100)
+        image: 'images/offer1.jpg',
+        title: 'FLAT 20% OFF',
+        coupon: 'DRW-LUCKY20',
+        expires: '31 Oct 2025'
+      },
+        {
+        id: 'offer-2',         // unique id (used for force testing)
+        weight: 20,            // relative weight (85 = 85% chance if total is 100)
+        image: 'images/offer1.jpg',
+        title: 'FLAT 20% OFF',
+        coupon: 'DRW-LUCKY20',
+        expires: '31 Oct 2025'
+      },
+        {
+        id: 'offer-3',         // unique id (used for force testing)
+        weight: 20,            // relative weight (85 = 85% chance if total is 100)
+        image: 'images/offer1.jpg',
+        title: 'FLAT 20% OFF',
+        coupon: 'DRW-LUCKY20',
+        expires: '31 Oct 2025'
+      },
+        {
+        id: 'meme-1',         // unique id (used for force testing)
+        weight: 80,            // relative weight (85 = 85% chance if total is 100)
+        image: 'images/offer1.jpg',
+        title: 'FLAT 20% OFF',
+        coupon: 'DRW-LUCKY20',
+        expires: '31 Oct 2025'
+      },
+        {
+        id: 'meme-2',         // unique id (used for force testing)
+        weight: 80,            // relative weight (85 = 85% chance if total is 100)
+        image: 'images/offer1.jpg',
+        title: 'FLAT 20% OFF',
+        coupon: 'DRW-LUCKY20',
+        expires: '31 Oct 2025'
+      },
+        {
+        id: 'meme-3',         // unique id (used for force testing)
+        weight: 80,            // relative weight (85 = 85% chance if total is 100)
         image: 'images/offer1.jpg',
         title: 'FLAT 20% OFF',
         coupon: 'DRW-LUCKY20',
         expires: '31 Oct 2025'
       },
       {
-        id: 'meme-1',
-        weight: 15,
+        id: 'meme-4',
+        weight: 80,
         image: 'images/meme1.jpg',
         title: 'You are the lucky one!',
         coupon: '',
@@ -122,7 +162,7 @@
     ];
 
     // If you want the same visitor to see the same pick repeatedly (for N hours):
-    const SAME_FOR_HOURS = 24; // set to 0 to always re-randomize per visit
+    const SAME_FOR_HOURS = 8; // set to 0 to always re-randomize per visit
     const STORAGE_KEY = 'drw_choice_v1';
 
     // Utility: read query param 'force' to force an item id for testing
